@@ -9,6 +9,12 @@ description: Academic profile and publications of Ngoc Giang Tran, Hanoi Nationa
 
 Lecturer in English Language Teaching and Applied Linguistics, Faculty of English, Hanoi National University of Education (HNUE), Vietnam.
 
+## Contact and profiles
+
+- Email: <ngocgiang.tran@hnue.edu.vn>
+- [ORCID: 0000-0002-3846-9475](https://orcid.org/0000-0002-3846-9475)
+- [Google Scholar](https://scholar.google.com/citations?user=QvCIjT0AAAAJ&hl=en)
+
 ## Current positions
 
 - Director, English Linguistics Programme
