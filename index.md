@@ -8,6 +8,12 @@ title: Trần Ngọc Giang
 
 Tiến sĩ, giảng viên Khoa Tiếng Anh, Trường Ngôn ngữ và Văn hoá, Trường Đại học Sư phạm Hà Nội.
 
+## Liên hệ và hồ sơ khoa học
+
+- Email: <ngocgiang.tran@hnue.edu.vn>
+- [ORCID: 0000-0002-3846-9475](https://orcid.org/0000-0002-3846-9475)
+- [Google Scholar](https://scholar.google.com/citations?user=QvCIjT0AAAAJ&hl=en)
+
 ## Công việc hiện tại
 
 - Chủ trì ngành Ngôn ngữ Anh
