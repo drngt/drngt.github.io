@@ -1,0 +1,32 @@
+---
+title: Trần Ngọc Giang
+---
+
+# Trần Ngọc Giang
+
+Tiến sĩ, giảng viên Khoa Tiếng Anh, Trường Ngôn ngữ và Văn hoá, Trường Đại học Sư phạm Hà Nội.
+
+## Công việc hiện tại
+
+- Chủ trì ngành Ngôn ngữ Anh
+- Trưởng nhóm chuyên môn Ngôn ngữ và Văn hoá Anh
+
+## Lĩnh vực quan tâm
+
+- Ngôn ngữ học và ngôn ngữ học ứng dụng
+- Giáo dục ngôn ngữ và đào tạo giáo viên
+- Công nghệ giáo dục, ICT và AI trong dạy học tiếng Anh
+- Năng lực đọc viết (literacies)
+
+## Học phần giảng dạy
+
+| Học phần | Bậc học |
+|---|---|
+| Phân tích diễn ngôn | Đại học |
+| Tiếng Anh Viết học thuật | Đại học |
+| Nhập môn Biên dịch | Đại học |
+| ICT trong dạy học tiếng Anh | Thạc sĩ |
+
+## Học vấn
+
+- Tiến sĩ, University of Newcastle, Úc (nhận bằng năm 2020)
