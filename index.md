@@ -2,6 +2,8 @@
 title: Trần Ngọc Giang
 ---
 
+[English](en.md)
+
 # Trần Ngọc Giang
 
 Tiến sĩ, giảng viên Khoa Tiếng Anh, Trường Ngôn ngữ và Văn hoá, Trường Đại học Sư phạm Hà Nội.
@@ -26,6 +28,10 @@ Tiến sĩ, giảng viên Khoa Tiếng Anh, Trường Ngôn ngữ và Văn hoá,
 | Tiếng Anh Viết học thuật | Đại học |
 | Nhập môn Biên dịch | Đại học |
 | ICT trong dạy học tiếng Anh | Thạc sĩ |
+
+## Công bố khoa học
+
+Xem [danh mục công bố](en.md#publications) trên trang tiếng Anh.
 
 ## Học vấn
 
